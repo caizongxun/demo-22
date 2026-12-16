@@ -1,0 +1,98 @@
+/* ==========================================================================
+   SYNTHOS AI — 3-Layer Design Token Spine
+   Soft Typography: Liberation Serif (Display) + DejaVu Sans (Body)
+   Themes: alabaster-warm (default), sandstone-mist, espresso-studio
+   ========================================================================== */
+
+:root {
+  --font-display: 'Liberation Serif', 'Georgia', serif;
+  --font-body: 'DejaVu Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.77rem;
+  --text-sm: 0.87rem;
+  --text-base: 0.98rem;
+  --text-lg: 1.1rem;
+  --text-xl: clamp(1.28rem, 1.8vw, 1.54rem);
+  --text-2xl: clamp(1.74rem, 2.7vw, 2.34rem);
+  --text-3xl: clamp(2.16rem, 4.0vw, 3.34rem);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --ease-prism: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --dur-fast: 180ms;
+  --dur-med: 360ms;
+  --dur-slow: 740ms;
+
+  --container-max: 1200px;
+}
+
+/* Theme 1: Alabaster Warm (Default Warm Human-Centered AI Light) */
+:root,
+[data-theme="alabaster-warm"] {
+  --bg: #FAF7F2;
+  --bg-alt: #F2ECE3;
+  --surface: #FFFDF9;
+  --surface-muted: #EDE6DB;
+  --fg: #29231E;
+  --fg-muted: #5E544C;
+  --fg-subtle: #82766C;
+  --border: rgba(41, 35, 30, 0.11);
+  --border-strong: rgba(41, 35, 30, 0.22);
+  --accent: #B86535;
+  --accent-hover: #9C5328;
+  --accent-soft: rgba(184, 101, 53, 0.12);
+  --accent-fg: #FFFDF9;
+  --secondary: #586B5B;
+  --secondary-soft: rgba(88, 107, 91, 0.14);
+  --shadow-soft: 0 14px 36px rgba(41, 35, 30, 0.06);
+  --shadow-card: 0 8px 22px rgba(41, 35, 30, 0.05);
+  --focus-ring: 0 0 0 3px rgba(184, 101, 53, 0.34);
+}
+
+/* Theme 2: Sandstone Mist (Soft Clay-Stone Light) */
+[data-theme="sandstone-mist"] {
+  --bg: #F2EFE9;
+  --bg-alt: #E9E4DB;
+  --surface: #FBF9F5;
+  --surface-muted: #E6E0D6;
+  --fg: #262421;
+  --fg-muted: #58524A;
+  --fg-subtle: #7B746A;
+  --border: rgba(38, 36, 33, 0.11);
+  --border-strong: rgba(38, 36, 33, 0.22);
+  --accent: #8E5F3E;
+  --accent-hover: #754C30;
+  --accent-soft: rgba(142, 95, 62, 0.13);
+  --accent-fg: #FBF9F5;
+  --secondary: #5C6B62;
+  --secondary-soft: rgba(92, 107, 98, 0.13);
+  --shadow-soft: 0 14px 36px rgba(38, 36, 33, 0.06);
+  --shadow-card: 0 8px 22px rgba(38, 36, 33, 0.05);
+  --focus-ring: 0 0 0 3px rgba(142, 95, 62, 0.34);
+}
+
+/* Theme 3: Espresso Studio (Calm Warm Dark) */
+[data-theme="espresso-studio"] {
+  --bg: #1B1714;
+  --bg-alt: #231E1A;
+  --surface: #26211D;
+  --surface-muted: #312A24;
+  --fg: #F4EFE8;
+  --fg-muted: #C9BEB3;
+  --fg-subtle: #9E9286;
+  --border: rgba(244, 239, 232, 0.11);
+  --border-strong: rgba(244, 239, 232, 0.22);
+  --accent: #DF9A68;
+  --accent-hover: #EAAC7E;
+  --accent-soft: rgba(223, 154, 104, 0.16);
+  --accent-fg: #1B1714;
+  --secondary: #92AD96;
+  --secondary-soft: rgba(146, 173, 150, 0.16);
+  --shadow-soft: 0 18px 44px rgba(0, 0, 0, 0.38);
+  --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.28);
+  --focus-ring: 0 0 0 3px rgba(223, 154, 104, 0.4);
+}
